@@ -1,0 +1,19 @@
+# fintech-video-room-python
+
+> Privacy-first Python service for scoped fintech video sessions and audit receipts.
+
+## What this repository proves
+
+User outcome: A compact service workflow for scoped rooms, payment decisions, notifications, and private receipts.
+Use case: fintech session review
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: rtc.room.create, rtc.token.issue, realtime.channel.create, realtime.publish, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_fintech_session.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
